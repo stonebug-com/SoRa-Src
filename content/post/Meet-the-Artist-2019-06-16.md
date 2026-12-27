@@ -16,5 +16,7 @@ showTags: false
 showSocial: false
 ---
 Modeschau mit Kleid und Schmuck
+<!--more-->
+
 <p>
 {{< image classes="fancybox nocaption fig-100" src="/img/Meet-The-Artist-2019-06-16.jpg" thumbnail="/img/Meet-The-Artist-2019-06-16.jpg" >}}

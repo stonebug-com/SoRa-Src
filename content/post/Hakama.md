@@ -16,6 +16,7 @@ showTags: false
 showSocial: false
 ---
 100% made in Switzerland.
+<!--more-->
 {{< image classes="fancybox nocaption fig-100" src="/img/sequoiah-trueblood-1.jpg" thumbnail="/img/hakama-1.jpg" >}} <p>
 {{< image classes="fancybox nocaption fig-100" src="/img/sequoiah-trueblood-1.jpg" thumbnail="/img/hakama-2.jpg" >}} <p>
 {{< image classes="fancybox nocaption fig-100" src="/img/sequoiah-trueblood-2.jpg" thumbnail="/img/hakama-3.jpg">}} 

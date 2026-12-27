@@ -16,5 +16,6 @@ showTags: false
 showSocial: false
 ---
 Im Gedenken an das tragische Unglück von Rana Plaza (April 2013) erweitert der Kulturpunkt seinen wöchentlichen Freitags-Näh-Treff auf drei Tage.
+<!--more-->
 
 <p><center>{{< image classes="fancybox nocaption fig-100" src="/img/fashionweek.jpg" thumbnail="/img/fashionweek.jpg">}}</center>

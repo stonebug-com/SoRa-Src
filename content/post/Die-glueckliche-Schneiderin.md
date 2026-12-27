@@ -14,10 +14,10 @@ coverImage: /img/die-glueckliche-schneiderin.jpg
 metaAlignment: center
 showTags: false
 showSocial: false
+summary: "Anfang September eröffnete Rahel Sonderegger ihr eigenes Schneideratelier in Egg. Für die 40-Jährige  ging damit ein Traum in Erfüllung."
 ---
 [EGG](http://zueriost.ch/bezirk-uster/egg/die-glueckliche-schneiderin/520387) **Anfang September eröffnete Rahel Sonderegger
 ihr eigenes Schneideratelier in Egg. Für die 40-Jährige  ging damit ein Traum in Erfüllung.**
-<!--more-->
 
 Kevin Weber
 <hr>

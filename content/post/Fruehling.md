@@ -16,5 +16,6 @@ showTags: false
 showSocial: false
 ---
 Im Atelier SoRa hat der Frühling begonnen.
+<!--more-->
 <p>
 {{< image classes="fancybox nocaption fig-100" src="/img/fruehling-2018.jpg" thumbnail="/img/fruehling-2018.jpg" >}}

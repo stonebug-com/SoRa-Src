@@ -10,7 +10,7 @@
                {{ with .Params.coverCaption }}hasCoverCaption{{ end }}">
         <section class="postShorten-group main-content-wrap">
           {{ partial "banner.html" . }}
-          {{ $paginator := .Paginate (where .Data.Pages "Type" "post") }}
+		  {{ $paginator := .Paginate (where .Site.RegularPages "Type" "in" site.Params.mainSections ) }}
           {{ range $paginator.Pages }}
             {{ .Render "summary" }}
           {{ end }}

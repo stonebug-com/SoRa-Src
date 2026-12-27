@@ -14,6 +14,7 @@ coverMeta: out
 metaAlignment: center
 showTags: false
 showSocial: false
+summary: "Die Hirsesäckli werden im Atelier SoRa exklusiv für die ZhdK aus Baumwollpopeline hergestellt und mit Bio-Goldhirse gefüllt."
 ---
 <center>
 Die Hirsesäckli werden im Atelier SoRa exklusiv für die ZhdK (Zürcher Hochschule der Künste) aus Baumwollpopeline hergestellt und mit Bio-Goldhirse gefüllt.

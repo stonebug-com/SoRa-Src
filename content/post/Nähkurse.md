@@ -14,6 +14,7 @@ coverMeta: out
 metaAlignment: center
 showTags: false
 showSocial: false
+summary: "Info und Anmeldung bei Rahel Sonderegger: 079 462 50 43"
 ---
 <center>Info und Anmeldung bei Rahel Sonderegger: 079 462 50 43</center>
 

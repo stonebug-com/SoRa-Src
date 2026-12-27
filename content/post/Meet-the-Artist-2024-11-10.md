@@ -14,6 +14,7 @@ coverMeta: out
 metaAlignment: center
 showTags: false
 showSocial: false
+summary: "Eine Herbst- und Winterschau vom 8. November bis 13. Dezember 2024."
 ---
 <center>
 Eine Herbst- und Winterschau vom 8. November bis 13. Dezember 2024.

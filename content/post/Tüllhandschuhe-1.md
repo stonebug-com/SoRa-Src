@@ -16,6 +16,7 @@ showTags: false
 showSocial: false
 ---
 Die festlichen Handschuhe werden aus dem zum Hochzeitskleid passenden Tüll hergestellt
+<!--more-->
 
 {{< image classes="fancybox nocaption fig-100" src="/img/tüll-handschuhe-1.jpg" thumbnail="/img/tüll-handschuhe-1.jpg" >}} <p>
 {{< image classes="fancybox nocaption fig-100" src="/img/tüll-handschuhe-2.jpg" thumbnail="/img/tüll-handschuhe-2.jpg">}} 

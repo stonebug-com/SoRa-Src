@@ -14,6 +14,7 @@ coverMeta: out
 metaAlignment: center
 showTags: false
 showSocial: false
+summary: "Die Highlights der 'Meet the Artist'-Modeshow"
 ---
 <center>
 Die Highlights der 'Meet the Artist'-Modeshow

@@ -14,6 +14,7 @@ coverMeta: out
 metaAlignment: center
 showTags: false
 showSocial: false
+summary: "Baumwoll-Märchen „König Geduld“, erzählt von Verena Lienert-Deiss."
 ---
 <center>
 Baumwoll-Märchen „König Geduld“, erzählt von Verena Lienert-Deiss.
